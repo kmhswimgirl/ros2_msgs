@@ -1,9 +1,16 @@
-# frontier message type 
+# exploration_interfaces/msg/Frontier.msg
 
-nav_desc/msg/GridCoord[] grid_cells
+# a list of grid cells 
+exploration_interfaces/msg/GridCoord[] grid_cells
 
-float64 squareness
+# centroid 
+exploration_interfaces/msg/GridCoord centroid
 
-int32
+# number of grid cells in the frontier
+int64 size_in_cells
 
-int32
+# real length
+float64 length
+
+# ratio of width over height
+float64 slope

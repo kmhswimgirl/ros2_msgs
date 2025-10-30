@@ -3,7 +3,7 @@
 <package format="3">
   <name>exploration_interfaces</name>
   <version>0.0.0</version>
-  <description>My custom message types for RBE3002</description>
+  <description>My custom message types for exploration</description>
   <maintainer email="kmherbstzuber@wpi.edu">kymadogg</maintainer>
   <license>TODO: License declaration</license>
 
