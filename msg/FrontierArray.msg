@@ -1,4 +1,4 @@
-# exploration_interfaces/msg/FrontierArray.msg
+# exploration_interfaces/FrontierArray.msg
 
 # an array of Frontier messages
-exploration_interfaces/msg/Frontier[]
+exploration_interfaces/Frontier[] frontiers

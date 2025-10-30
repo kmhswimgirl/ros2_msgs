@@ -13,9 +13,10 @@ find_package(rosidl_default_generators REQUIRED)
 # find_package(<dependency> REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
+  "msg/GridCoord.msg"
+  "msg/GridCoordArray.msg"
   "msg/Frontier.msg"
   "msg/FrontierArray.msg"
-  "msg/GridCoord.msg"
 )
 
 ament_export_dependencies(rosidl_default_runtime)
